@@ -6,8 +6,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Rathish-RK-123/-Rathish-RK-123/main/bench-poster.webp">
-    <img src="https://raw.githubusercontent.com/Rathish-RK-123/-Rathish-RK-123/main/bench-loop.gif" width="100%" alt="Anime Rathish tests a sensor and microcontroller. A cartoon electric shock makes the components pop and leaves his face soot-covered. The scene resets and repeats.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="bench-poster.webp">
+    <img src="bench-loop.gif" width="100%" alt="Anime Rathish tests a sensor and microcontroller. A cartoon electric shock makes the components pop and leaves his face soot-covered. The scene resets and repeats.">
   </picture>
 </p>
 
@@ -26,7 +26,7 @@ Each branch represents one skill. Open the portfolio for the interactive view.
 
 ### Programming
 
-[![Individual Programming skill branches](https://raw.githubusercontent.com/Rathish-RK-123/-Rathish-RK-123/main/skills-programming.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#skills)
+[![Individual Programming skill branches](skills-programming.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#skills)
 
 <details>
 <summary>Skills in this branch group</summary>
@@ -41,7 +41,7 @@ Each branch represents one skill. Open the portfolio for the interactive view.
 
 ### Linux & toolchains
 
-[![Individual Linux &amp; toolchains skill branches](https://raw.githubusercontent.com/Rathish-RK-123/-Rathish-RK-123/main/skills-linux-toolchains.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#skills)
+[![Individual Linux &amp; toolchains skill branches](skills-linux-toolchains.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#skills)
 
 <details>
 <summary>Skills in this branch group</summary>
@@ -63,7 +63,7 @@ Each branch represents one skill. Open the portfolio for the interactive view.
 
 ### Hardware & RTOS
 
-[![Individual Hardware &amp; RTOS skill branches](https://raw.githubusercontent.com/Rathish-RK-123/-Rathish-RK-123/main/skills-hardware-rtos.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#skills)
+[![Individual Hardware &amp; RTOS skill branches](skills-hardware-rtos.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#skills)
 
 <details>
 <summary>Skills in this branch group</summary>
@@ -89,7 +89,7 @@ Each branch represents one skill. Open the portfolio for the interactive view.
 
 ### Edge AI & robotics
 
-[![Individual Edge AI &amp; robotics skill branches](https://raw.githubusercontent.com/Rathish-RK-123/-Rathish-RK-123/main/skills-edge-ai-robotics.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#skills)
+[![Individual Edge AI &amp; robotics skill branches](skills-edge-ai-robotics.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#skills)
 
 <details>
 <summary>Skills in this branch group</summary>
@@ -110,7 +110,7 @@ Each branch represents one skill. Open the portfolio for the interactive view.
 
 ### Interfaces & EDA
 
-[![Individual Interfaces &amp; EDA skill branches](https://raw.githubusercontent.com/Rathish-RK-123/-Rathish-RK-123/main/skills-interfaces-eda.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#skills)
+[![Individual Interfaces &amp; EDA skill branches](skills-interfaces-eda.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#skills)
 
 <details>
 <summary>Skills in this branch group</summary>
@@ -137,7 +137,7 @@ Each branch represents one skill. Open the portfolio for the interactive view.
 
 ### Design & communication
 
-[![Individual Design &amp; communication skill branches](https://raw.githubusercontent.com/Rathish-RK-123/-Rathish-RK-123/main/skills-design-communication.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#skills)
+[![Individual Design &amp; communication skill branches](skills-design-communication.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#skills)
 
 <details>
 <summary>Skills in this branch group</summary>
@@ -155,7 +155,7 @@ Each branch represents one skill. Open the portfolio for the interactive view.
 
 ## Project garage
 
-[![ARISE V2 in the project garage. Open the interactive gallery to explore all 10 bays](https://raw.githubusercontent.com/Rathish-RK-123/-Rathish-RK-123/main/garage-preview.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage)
+[![ARISE V2 in the project garage. Open the interactive gallery to explore all 10 bays](garage-preview.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage)
 
 [**Open the interactive garage**](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage) · [All public repositories](https://github.com/Rathish-RK-123?tab=repositories)
 
