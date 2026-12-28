@@ -1,6 +1,6 @@
 # Asset credits
 
-The widescreen anime workbench sequence, glowing tree, and garage backdrop are original generated artwork. The portrait photographs used as reference are outside this repository.
+The widescreen workbench animation is a silent 24 fps adaptation of the user-provided animation.mp4. One complete test, burst and reset sequence is retained, with a short end-to-start transition. The animated WebP is 960 × 540 and repeats continuously. The glowing tree and garage backdrop are original generated artwork. The individual skill tree uses credited technology marks and neutral leaf symbols where no verified mark is available. The portrait photographs and source MP4 are outside this repository.
 
 - Technology marks from [Devicon](https://github.com/devicons/devicon/tree/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6), MIT license below. Linux uses the Tux mark.
 - [FreeRTOS logo](https://commons.wikimedia.org/wiki/File:Logo_freeRTOS.png), sourced from the FreeRTOS site through Wikimedia Commons.
@@ -41,7 +41,3 @@ FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
 COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
 IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
-## Workbench and individual skill branches
-
-The workbench GIF is a silent 16:9 adaptation of the user-provided animation.mp4, sampled at one frame per second. The poster is its first frame. Individual skill diagrams use the existing credited technology marks where available. General concepts use illustrative symbols.

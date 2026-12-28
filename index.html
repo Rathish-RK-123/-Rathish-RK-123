@@ -46,13 +46,13 @@ nav a:hover, .external:hover { color: var(--mint); }
 .external span { color: var(--mint); padding-left: .1rem; }
 
 .hero { padding: clamp(2.1rem, 5.5vw, 4.9rem) 0 clamp(3.1rem, 7vw, 5rem); }
-.hero-copy { width: min(100%, 57rem); margin: 0 auto 1.15rem; }
+.hero-copy { width: 100%; margin: 0 auto 1.15rem; }
 .hero h1 { font-size: clamp(2.55rem, 7.5vw, 5.9rem); line-height: .98; letter-spacing: -.077em; margin: 0 0 .55rem; font-weight: 850; }
 .intro { color: #c8d7d6; font-size: clamp(.94rem, 1.6vw, 1.12rem); margin: 0; }
 .primary { display: inline-flex; margin-top: .85rem; gap: 1.15rem; padding: .52rem .78rem; align-items: center; color: #062018; background: var(--mint); text-decoration: none; font-weight: 760; font-size: .78rem; border-radius: .35rem; }
 .primary:hover { background: #b3ffea; }
 .primary span { font-size: 1.05rem; }
-.bench { width: min(100%, 57rem); margin: 0 auto; border: 1px solid #376156; padding: .45rem; border-radius: .75rem; background: #132628; box-shadow: 0 1.1rem 4rem #030b0b99; }
+.bench { width: 100%; margin: 0 auto; border: 1px solid #376156; padding: .45rem; border-radius: .75rem; background: #132628; box-shadow: 0 1.1rem 4rem #030b0b99; }
 .bench-visual { aspect-ratio: 16/9; border-radius: .38rem; overflow: hidden; background-color: #15242e; }
 .bench img { width: 100%; height: 100%; object-fit: contain; }
 .bench figcaption { display: flex; align-items: center; justify-content: space-between; padding: .44rem .24rem .04rem .46rem; color: #c8dfd8; font: 600 .7rem/1.2 var(--mono); }
@@ -66,13 +66,11 @@ nav a:hover, .external:hover { color: var(--mint); }
 .section-heading h2 { margin: 0; font-size: clamp(2rem, 4.9vw, 4rem); font-weight: 795; letter-spacing: -.065em; line-height: 1.02; }
 
 .skill-tree { border: 1px solid #285c66; border-radius: .75rem; overflow: hidden; background: #0a181f; }
-.tree-map { position: relative; isolation: isolate; aspect-ratio: 16/9; }
-.tree-art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
-.tree-map::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(#03142117, #031d2620 68%, #07181c8f); }
-.branches { margin: 0; padding: 0; list-style: none; }
-.branches > li { position: absolute; top: var(--y); left: var(--x); transform: translate(-50%, -50%); text-align: center; }
-.branches > li::before { content: ''; position: absolute; width: .6rem; height: .6rem; left: calc(50% - .3rem); top: calc(100% + .34rem); border-radius: 50%; background: var(--branch); box-shadow: 0 0 10px 4px color-mix(in srgb,var(--branch),transparent 50%); }
-.branches button { white-space: nowrap; min-width: 8rem; border: 1px solid color-mix(in srgb,var(--branch),#12343b 30%); border-radius: .65rem; background: #081923ee; color: #e7f9fc; padding: .48rem .75rem .51rem; font-size: clamp(.75rem, 1.4vw, .99rem); font-weight: 720; line-height: 1.25; box-shadow: 0 6px 20px #0009; transition: border-color .2s, background .2s, box-shadow .2s; }
+.tree-map { position: relative; background: #081b28; }
+.tree-art { display: block; width: 100%; height: auto; }
+.branches { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .65rem; margin: 0; padding: .85rem; list-style: none; background: #0c2029; }
+.branches > li { min-width: 0; text-align: center; }
+.branches button { display: block; width: 100%; height: 100%; border: 1px solid color-mix(in srgb,var(--branch),#12343b 30%); border-radius: .65rem; background: #081923ee; color: #e7f9fc; padding: .65rem .5rem; font-size: clamp(.75rem, 1.4vw, 1rem); font-weight: 720; line-height: 1.25; transition: border-color .2s, background .2s, box-shadow .2s; }
 .branches button:hover, .branches button[aria-pressed="true"] { background: #12333b; border-color: var(--branch); box-shadow: 0 0 16px color-mix(in srgb,var(--branch),transparent 52%); }
 .branch-logos { display: flex; justify-content: center; gap: .32rem; margin-bottom: .33rem; }
 .branch-logos img, .branch-detail li img, .stack-table img, .bench-mat li img { object-fit: contain; width: 1.45rem; height: 1.45rem; background: #eaf4f3; border-radius: .23rem; padding: .12rem; flex: none; }
@@ -140,10 +138,8 @@ nav a:hover, .external:hover { color: var(--mint); }
 @media (max-width: 575px) {
   .hero { padding-top: 2.35rem; }
   .hero h1 { font-size: clamp(2.4rem, 9.4vw, 4.3rem); }
-  .tree-map { min-height: 18rem; }
-  .branches > li:nth-child(odd) { left: 24%; }
-  .branches > li:nth-child(even) { left: 76%; }
-  .branches button { min-width: 0; max-width: 9.5rem; padding: .4rem .52rem; font-size: .68rem; white-space: normal; }
+  .branches { grid-template-columns: repeat(2,minmax(0,1fr)); gap: .4rem; padding: .5rem; }
+  .branches button { min-width: 0; padding: .5rem; font-size: .77rem; white-space: normal; }
   .branch-logos { gap: .2rem; }
   .branch-logos img { width: 1.19rem; height: 1.05rem; }
   .section-heading { flex-wrap: wrap; }
@@ -184,7 +180,7 @@ nav a:hover, .external:hover { color: var(--mint); }
       </div>
       <figure class="bench">
         <div class="bench-visual">
-          <img id="bench-image" width="640" height="360" src="bench-poster.webp" alt="Anime Rathish tests a sensor and microcontroller at his workbench. A small electric arc startles him, the components pop, and his face is dusted with soot before the test restarts.">
+          <img id="bench-image" width="960" height="540" src="workbench-poster-v4.webp" alt="Anime Rathish tests a sensor and microcontroller at his workbench. An electric arc and cartoon burst leave him soot-covered before the workbench magically resets and testing resumes.">
         </div>
         <figcaption>
           <span class="bench-caption"><span class="signal"></span> Sensor bench</span>
@@ -197,9 +193,9 @@ nav a:hover, .external:hover { color: var(--mint); }
       <div class="section-heading"><h2 id="skills-title">Skill tree</h2></div>
       <div class="skill-tree">
         <div class="tree-map">
-          <img class="tree-art" src="skill-tree-art.webp" width="1504" height="846" alt="" loading="lazy">
-          <ul class="branches" id="branches" aria-label="Skill branches"></ul>
+          <img class="tree-art" src="skill-tree-individual-v4.svg" width="1000" height="4762" alt="Complete engineering skill tree with one branch for each of 69 skills" loading="lazy">
         </div>
+        <ul class="branches" id="branches" aria-label="Skill categories for text navigation"></ul>
         <section class="branch-detail" id="branch-detail" aria-labelledby="branch-name" hidden>
           <h3 id="branch-name"></h3>
           <ul id="branch-leaves"></ul>
@@ -462,7 +458,7 @@ let playing;
 
 function setAnimation(play) {
   playing = play;
-  bench.src = play ? 'bench-loop.gif' : 'bench-poster.webp';
+  bench.src = play ? 'workbench-v4.webp' : 'workbench-poster-v4.webp';
   benchToggle.setAttribute('aria-label', `${play ? 'Pause' : 'Play'} workbench animation`);
   benchToggle.firstElementChild.textContent = play ? 'Ⅱ' : '▶';
   byId('bench-toggle-text').textContent = play ? 'Pause' : 'Play';
