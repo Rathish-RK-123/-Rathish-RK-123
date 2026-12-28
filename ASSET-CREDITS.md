@@ -1,10 +1,23 @@
 # Asset credits
 
-The anime workbench and garage backdrop are original generated artwork. The portrait photographs used as reference are outside this repository.
+The widescreen anime workbench sequence, glowing tree, and garage backdrop are original generated artwork. The portrait photographs used as reference are outside this repository.
 
 - Technology marks from [Devicon](https://github.com/devicons/devicon/tree/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6), MIT license below. Linux uses the Tux mark.
 - [FreeRTOS logo](https://commons.wikimedia.org/wiki/File:Logo_freeRTOS.png), sourced from the FreeRTOS site through Wikimedia Commons.
-- Technology and tool marks identify the corresponding products. Other leaves use pictograms or short labels.
+- Brand marks and additional sources are listed below. General skills and brands without a verified asset are displayed as text. The garage project-category glyphs are illustrations.
+
+- [Arm](<https://commons.wikimedia.org/wiki/File:Arm_logo_2025.svg>)
+- [AutoCAD](<https://commons.wikimedia.org/wiki/File:Autodesk_AutoCAD_Logo.svg>)
+- [Cadence](<https://commons.wikimedia.org/wiki/File:Cadence-Logo.svg>)
+- [KiCad](<https://commons.wikimedia.org/wiki/File:KiCad_logo_square.svg>)
+- [NVIDIA](<https://commons.wikimedia.org/wiki/File:Nvidia_Logo.svg>)
+- [Renesas Electronics](<https://commons.wikimedia.org/wiki/File:Renesas_Electronics_logo.svg>)
+- [STMicroelectronics](<https://commons.wikimedia.org/wiki/File:STMicroelectronics-Logo.svg>)
+- [DIALux](<https://commons.wikimedia.org/wiki/File:DIALux_Logo.png>)
+- [GNU head, CC BY-SA 3.0](<https://commons.wikimedia.org/wiki/File:GNU.png>)
+- [Microsoft Word](<https://commons.wikimedia.org/wiki/File:Microsoft_Office_Word_(2025%E2%80%93present).svg>)
+- [ONNX Runtime](<https://azure.microsoft.com/en-us/blog/onnx-runtime-is-now-open-source/>)
+- [QNX](<https://commons.wikimedia.org/wiki/File:QNX-Logo-QNX-CORAL-RGB.svg>)
 
 ## Devicon license
 
