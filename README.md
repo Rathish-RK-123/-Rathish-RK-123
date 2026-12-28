@@ -6,8 +6,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Rathish-RK-123/-Rathish-RK-123/main/bench-poster.webp">
-    <img src="https://raw.githubusercontent.com/Rathish-RK-123/-Rathish-RK-123/main/bench-loop.gif" width="640" height="360" alt="Anime Rathish tests a sensor and microcontroller. A cartoon electric shock makes the components pop and leaves his face soot-covered. The scene resets and repeats.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="bench-poster.webp">
+    <img src="bench-loop.gif" width="100%" alt="Anime Rathish tests a sensor and microcontroller. A cartoon electric shock makes the components pop and leaves his face soot-covered. The scene resets and repeats.">
   </picture>
 </p>
 
@@ -22,10 +22,14 @@ I'm always curious to explore new technologies, experiment with different approa
 
 ## Skill tree
 
-[![Glowing anime tree with six branches marked by authentic technology logos](https://raw.githubusercontent.com/Rathish-RK-123/-Rathish-RK-123/main/skill-tree.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#skills)
+Each branch represents one skill. Open the portfolio for the interactive view.
+
+### Programming
+
+[![Individual Programming skill branches](skills-programming.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#skills)
 
 <details>
-<summary><strong>Programming</strong></summary>
+<summary>Skills in this branch group</summary>
 
 - C
 - Embedded C
@@ -35,8 +39,12 @@ I'm always curious to explore new technologies, experiment with different approa
 
 </details>
 
+### Linux & toolchains
+
+[![Individual Linux &amp; toolchains skill branches](skills-linux-toolchains.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#skills)
+
 <details>
-<summary><strong>Linux &amp; toolchains</strong></summary>
+<summary>Skills in this branch group</summary>
 
 - Embedded Linux
 - GCC
@@ -53,8 +61,12 @@ I'm always curious to explore new technologies, experiment with different approa
 
 </details>
 
+### Hardware & RTOS
+
+[![Individual Hardware &amp; RTOS skill branches](skills-hardware-rtos.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#skills)
+
 <details>
-<summary><strong>Hardware &amp; RTOS</strong></summary>
+<summary>Skills in this branch group</summary>
 
 - Arm Cortex-M
 - Renesas RA6E2
@@ -75,8 +87,12 @@ I'm always curious to explore new technologies, experiment with different approa
 
 </details>
 
+### Edge AI & robotics
+
+[![Individual Edge AI &amp; robotics skill branches](skills-edge-ai-robotics.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#skills)
+
 <details>
-<summary><strong>Edge AI &amp; robotics</strong></summary>
+<summary>Skills in this branch group</summary>
 
 - AI orchestration
 - Edge AI lifecycle
@@ -92,8 +108,12 @@ I'm always curious to explore new technologies, experiment with different approa
 
 </details>
 
+### Interfaces & EDA
+
+[![Individual Interfaces &amp; EDA skill branches](skills-interfaces-eda.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#skills)
+
 <details>
-<summary><strong>Interfaces &amp; EDA</strong></summary>
+<summary>Skills in this branch group</summary>
 
 - UART
 - SPI
@@ -115,8 +135,12 @@ I'm always curious to explore new technologies, experiment with different approa
 
 </details>
 
+### Design & communication
+
+[![Individual Design &amp; communication skill branches](skills-design-communication.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#skills)
+
 <details>
-<summary><strong>Design &amp; communication</strong></summary>
+<summary>Skills in this branch group</summary>
 
 - Canva
 - Figma
@@ -131,7 +155,7 @@ I'm always curious to explore new technologies, experiment with different approa
 
 ## Project garage
 
-[![ARISE V2 in the project garage. Open the interactive gallery to explore all 10 bays](https://raw.githubusercontent.com/Rathish-RK-123/-Rathish-RK-123/main/garage-preview.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage)
+[![ARISE V2 in the project garage. Open the interactive gallery to explore all 10 bays](garage-preview.svg)](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage)
 
 [**Open the interactive garage**](https://rathish-rk-123.github.io/-Rathish-RK-123/#garage) · [All public repositories](https://github.com/Rathish-RK-123?tab=repositories)
 

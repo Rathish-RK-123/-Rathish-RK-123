@@ -41,3 +41,7 @@ FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
 COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
 IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+## Workbench and individual skill branches
+
+The workbench GIF is a silent 16:9 adaptation of the user-provided animation.mp4, sampled at one frame per second. The poster is its first frame. Individual skill diagrams use the existing credited technology marks where available. General concepts use illustrative symbols.
